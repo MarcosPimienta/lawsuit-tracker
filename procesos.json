@@ -605,7 +605,7 @@
       "idConexion": 240,
       "llaveProceso": "76001400300820240121700",
       "fechaProceso": "2024-12-02T00:00:00",
-      "fechaUltimaActuacion": "2026-12-09T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
       "despacho": "JUZGADO 010 CIVIL MUNICIPAL DE EJECUCIÓN DE SENTENCIAS DE CALI ",
       "departamento": "VALLE DEL CAUCA",
       "sujetosProcesales": "Demandante: CODERISE INTERNATIONAL | Demandado: IVAN CAMILO OCAMPO RODRIGUEZ | Demandado: KAREN LIZETH MENDEZ HERNANDEZ ",
@@ -872,7 +872,7 @@
       "fechaUltimaActuacion": "2026-03-12T00:00:00",
       "despacho": "JUZGADO 001 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE SANTA MARTA ",
       "departamento": "MAGDALENA",
-      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: WILLIAM  CONTRERAS BAYONA  \r\n\t\t\t\t\t | Demandado/indiciado/causante: DAIVER DANIEL CONTRERAS\r\n\t\t\t\t\tPLATA | Defensor Privado: WILLIAM ALBERTO FURNIELES\r\n\t\t\t\t\tROMERO ",
+      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: DAIVER DANIEL CONTRERAS\r\n\t\t\t\t\tPLATA | Demandado/indiciado/causante: WILLIAM  CONTRERAS BAYONA  \r\n\t\t\t\t\t | Defensor Privado: WILLIAM ALBERTO FURNIELES\r\n\t\t\t\t\tROMERO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4016,7 +4016,7 @@
       "fechaUltimaActuacion": "2025-07-23T00:00:00",
       "despacho": "JUZGADO 003 PROMISCUO MUNICIPAL DE SABANALARGA ",
       "departamento": "ATLÁNTICO",
-      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: ELIZABETH CRISTINA CUENTAS CANTILLO  \r\n\t\t\t\t\t | Demandado/indiciado/causante: ana idamis cantillo\r\n\t\t\t\t\tbrochero ",
+      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: ana idamis cantillo\r\n\t\t\t\t\tbrochero | Demandado/indiciado/causante: ELIZABETH CRISTINA CUENTAS CANTILLO  \r\n\t\t\t\t\t ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4709,7 +4709,7 @@
       "idConexion": 320,
       "llaveProceso": "05001400302820230136400",
       "fechaProceso": "2023-09-07T00:00:00",
-      "fechaUltimaActuacion": "2026-11-27T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
       "despacho": "JUZGADO 009 CIVIL MUNICIPAL DE EJECUCIÓN DE SENTENCIAS DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
       "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: DIEGO ALEJANDRO ROJAS RIVERA | Demandado/indiciado/causante: RUBEN DARIO ROJAS ESTRADA ",
@@ -5189,7 +5189,7 @@
       "idConexion": 320,
       "llaveProceso": "05001400301620230131700",
       "fechaProceso": "2023-09-28T00:00:00",
-      "fechaUltimaActuacion": "2026-12-07T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
       "despacho": "JUZGADO 009 CIVIL MUNICIPAL DE EJECUCIÓN DE SENTENCIAS DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
       "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: MARTHA DILIA CASTRO RAMIREZ | Demandado/indiciado/causante: JONATAN RICARDO MAZO CASTRO ",
@@ -5885,7 +5885,7 @@
       "idConexion": 320,
       "llaveProceso": "76001418900920260001300",
       "fechaProceso": null,
-      "fechaUltimaActuacion": "2026-10-23T00:00:00",
+      "fechaUltimaActuacion": "2026-12-11T00:00:00",
       "despacho": "JUZGADO 009 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE CALI ",
       "departamento": "VALLE DEL CAUCA",
       "sujetosProcesales": "Demandante/accionante: ASTORGA MANAGEMENT SAS | Demandado/indiciado/causante: JOHANNA  BALCAZAR\r\n\t\t\t\t\t | Demandado/indiciado/causante: MARIA GLORIA ZARTA\r\n\t\t\t\t\tCARRILLO ",
@@ -6929,7 +6929,7 @@
       "idConexion": 320,
       "llaveProceso": "05001400303220260046000",
       "fechaProceso": "2026-03-25T00:00:00",
-      "fechaUltimaActuacion": "2026-08-02T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
       "despacho": "DESPACHO 036 - JUZGADO MUNICIPAL - CIVIL - MEDELLÍN *",
       "departamento": "ANTIOQUIA",
       "sujetosProcesales": "Demandante/accionante: ASTORGA MANAGEMENT SAS | Demandado/indiciado/causante: Juan Esteban Hernandez Pedraza | Demandado/indiciado/causante: mELISA PEDRAZA MORALES\r\n\t\t\t\t\t ",
@@ -6944,7 +6944,7 @@
       "fechaUltimaActuacion": "2025-08-29T00:00:00",
       "despacho": "JUZGADO 033 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: ASTORGA MANAGEMENT SAS | Demandado/indiciado/causante: MARTHA CECILIA OLARTE HOYOS | Demandado/indiciado/causante: RENE MAURICIO OLARTE ",
+      "sujetosProcesales": "Demandante/accionante: ASTORGA MANAGEMENT SAS | Demandado/indiciado/causante: RENE MAURICIO OLARTE | Demandado/indiciado/causante: MARTHA CECILIA OLARTE HOYOS ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8564,7 +8564,7 @@
       "fechaUltimaActuacion": "2026-06-16T00:00:00",
       "despacho": "DESPACHO 036 - JUZGADO MUNICIPAL - CIVIL - MEDELLÍN *",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE CALI | Demandado/indiciado/causante: DANIEL ALEXANDER CHICA ECHEVERRI | Demandado/indiciado/causante: TATIANA PAULINA VILLA VASQUEZ ",
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE CALI | Demandado/indiciado/causante: TATIANA PAULINA VILLA VASQUEZ | Demandado/indiciado/causante: DANIEL ALEXANDER CHICA ECHEVERRI ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8612,7 +8612,7 @@
       "fechaUltimaActuacion": "2025-02-25T00:00:00",
       "despacho": "JUZGADO 023 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: LUIGGY ANDRES ARRIETA MORENO | Demandado/indiciado/causante: MARCIAL ORCAR ARRIETA PATERNINA ",
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: MARCIAL ORCAR ARRIETA PATERNINA | Demandado/indiciado/causante: LUIGGY ANDRES ARRIETA MORENO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8624,7 +8624,7 @@
       "fechaUltimaActuacion": "2026-10-30T00:00:00",
       "despacho": "JUZGADO 023 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: Pablo Emilio Agudelo Garavito | Demandado/indiciado/causante: Miriam Cecilia Garavito Rojas ",
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: Miriam Cecilia Garavito Rojas | Demandado/indiciado/causante: Pablo Emilio Agudelo Garavito ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8660,7 +8660,7 @@
       "fechaUltimaActuacion": "2025-05-19T00:00:00",
       "despacho": "JUZGADO 025 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: LUIGGY ANDRES ARRIETA MORENO | Demandado/indiciado/causante: MARCIAL ORCAR ARRIETA PATERNINA ",
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: MARCIAL ORCAR ARRIETA PATERNINA | Demandado/indiciado/causante: LUIGGY ANDRES ARRIETA MORENO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8684,7 +8684,7 @@
       "fechaUltimaActuacion": "2026-04-27T00:00:00",
       "despacho": "JUZGADO 025 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: Fideicomiso Academia de Software de Cali  \r\n\t\t\t\t\t | Demandado/indiciado/causante: MARTHA ANGELICA RESTREPO\r\n\t\t\t\t\tQUICENO | Demandado/indiciado/causante: CAMILO ANDRES PULGARIN\r\n\t\t\t\t\tRESTREPO | Defensor Privado: DANIEL FELIPE MONTIEL\r\n\t\t\t\t\tVERA ",
+      "sujetosProcesales": "Demandante/accionante: Fideicomiso Academia de Software de Cali  \r\n\t\t\t\t\t | Demandado/indiciado/causante: CAMILO ANDRES PULGARIN\r\n\t\t\t\t\tRESTREPO | Demandado/indiciado/causante: MARTHA ANGELICA RESTREPO\r\n\t\t\t\t\tQUICENO | Defensor Privado: DANIEL FELIPE MONTIEL\r\n\t\t\t\t\tVERA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8696,7 +8696,7 @@
       "fechaUltimaActuacion": "2025-10-30T00:00:00",
       "despacho": "JUZGADO 027 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: LISETH ARIAS VALLE | Demandado/indiciado/causante: LAURA VASQUEZ ARIAS ",
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: LAURA VASQUEZ ARIAS | Demandado/indiciado/causante: LISETH ARIAS VALLE ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -8744,7 +8744,7 @@
       "fechaUltimaActuacion": "2026-05-06T00:00:00",
       "despacho": "JUZGADO 005 CIVIL MUNICIPAL DE EJECUCIÓN DE SENTENCIAS DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado: JOSE JAVIER DIAZ QUESASA | Demandado: BEATRIZ QUESADA CUESTA ",
+      "sujetosProcesales": "Demandante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado: BEATRIZ QUESADA CUESTA | Demandado: JOSE JAVIER DIAZ QUESASA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -9044,7 +9044,7 @@
       "fechaUltimaActuacion": "2026-04-23T00:00:00",
       "despacho": "JUZGADO 054 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: LUMNI COLOMBIA S.A.S. | Demandado: CLAUDIA MILENA LOAIZA JIMENEZ | Demandado: ASHLY VALENTINA JUYA LOAIZA ",
+      "sujetosProcesales": "Demandante: LUMNI COLOMBIA S.A.S. | Demandado: ASHLY VALENTINA JUYA LOAIZA | Demandado: CLAUDIA MILENA LOAIZA JIMENEZ ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -9164,7 +9164,7 @@
       "fechaUltimaActuacion": "2025-03-18T00:00:00",
       "despacho": "JUZGADO 004 CIVIL MUNICIPAL DE BUCARAMANGA ",
       "departamento": "SANTANDER",
-      "sujetosProcesales": "Demandante: ANDERSON DAVID ARIAS TARAZONA | Demandante: ANGIE NATALIA ARIAS GOMEZ | Demandado: FIDEICOMISO DE ADMINISTRACION Y PAGOS FONDO TALENTO III ADMINISTRADO POR FIDUCIARIA ITAU | Demandado: LUMNI COLOMBIA SAS ",
+      "sujetosProcesales": "Demandante: ANGIE NATALIA ARIAS GOMEZ | Demandante: ANDERSON DAVID ARIAS TARAZONA | Demandado: FIDEICOMISO DE ADMINISTRACION Y PAGOS FONDO TALENTO III ADMINISTRADO POR FIDUCIARIA ITAU | Demandado: LUMNI COLOMBIA SAS ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -9680,7 +9680,7 @@
       "fechaUltimaActuacion": "2026-07-01T00:00:00",
       "despacho": "JUZGADO 001 PROMISCUO MUNICIPAL DE COPACABANA ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: BRAYAN DAVID POLO\r\n\t\t\t\t\tCOHEN | Demandado/indiciado/causante: PRA GROUP COLOMBIA HOLDING S.A.S. | Demandado/indiciado/causante: RAPPIPAY COMPANIA DE FINANCIAMIENTO | Demandado/indiciado/causante: lumni colombia s.a.s | Defensor Privado: ANDRES JULIAN DELGADO\r\n\t\t\t\t\tGONZALEZ ",
+      "sujetosProcesales": "Demandante/accionante: BRAYAN DAVID POLO\r\n\t\t\t\t\tCOHEN | Demandado/indiciado/causante: lumni colombia s.a.s | Demandado/indiciado/causante: RAPPIPAY COMPANIA DE FINANCIAMIENTO | Demandado/indiciado/causante: PRA GROUP COLOMBIA HOLDING S.A.S. | Defensor Privado: ANDRES JULIAN DELGADO\r\n\t\t\t\t\tGONZALEZ ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -10220,7 +10220,7 @@
       "fechaUltimaActuacion": "2026-10-29T00:00:00",
       "despacho": "JUZGADO 007 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: SILVANA  JARAMLILLLO GONZALES | Demandado/indiciado/causante: banco davivienda s.a | Demandado/indiciado/causante: Fideicomiso Academia de Software de Cali  \r\n\t\t\t\t\t | Defensor Privado: JHONNATAN ALEXIS DUQUE\r\n\t\t\t\t\t ",
+      "sujetosProcesales": "Demandante/accionante: SILVANA  JARAMLILLLO GONZALES | Demandado/indiciado/causante: Fideicomiso Academia de Software de Cali  \r\n\t\t\t\t\t | Demandado/indiciado/causante: banco davivienda s.a | Defensor Privado: JHONNATAN ALEXIS DUQUE\r\n\t\t\t\t\t ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -10292,7 +10292,7 @@
       "fechaUltimaActuacion": "2026-10-01T00:00:00",
       "despacho": "JUZGADO 003 CIVIL DEL CIRCUITO DE CALI ",
       "departamento": "VALLE DEL CAUCA",
-      "sujetosProcesales": "Demandante: FIDEICOMISO ACADEMIA DE SOFWARE DE CALI | Demandado: RICKY MOSQUERA QUINTERO | Demandado: GLORIA QUINTERO VELEZ ",
+      "sujetosProcesales": "Demandante: FIDEICOMISO ACADEMIA DE SOFWARE DE CALI | Demandado: GLORIA QUINTERO VELEZ | Demandado: RICKY MOSQUERA QUINTERO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -10544,7 +10544,7 @@
       "fechaUltimaActuacion": "2026-11-10T00:00:00",
       "despacho": "JUZGADO 015 CIVIL DEL CIRCUITO DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: DAVID  HERAZO CORREA | Demandado/indiciado/causante: GUAMA    | Demandado/indiciado/causante: LUMNI COLOMBIA SAS    | Demandado/indiciado/causante: TECNOLOGIA EN CUENTAS POR COBRAR SAS    | Demandado/indiciado/causante: BANCO DE OCCIDENTE SA BANCARIA   | Demandado/indiciado/causante: MUNICIPIO DE MEDELLIN | Demandado/indiciado/causante: banco davivienda s.a | Demandado/indiciado/causante: LOGROS FACTORING COLOMBIA SA | Demandado/indiciado/causante: banco falabela | Demandado/indiciado/causante: PATRIMONIO AUTONOMO FAFP JCAP CFG 01 | Demandado/indiciado/causante: -COMPAÑIA DE FINANCIAMIENTO TUYA S.A. | Demandado/indiciado/causante: serfinanza s.a | Defensor Privado: JEFFERSON  SALAZAR GUERRA ",
+      "sujetosProcesales": "Demandante/accionante: DAVID  HERAZO CORREA | Demandado/indiciado/causante: GUAMA    | Demandado/indiciado/causante: LUMNI COLOMBIA SAS    | Demandado/indiciado/causante: TECNOLOGIA EN CUENTAS POR COBRAR SAS    | Demandado/indiciado/causante: -COMPAÑIA DE FINANCIAMIENTO TUYA S.A. | Demandado/indiciado/causante: PATRIMONIO AUTONOMO FAFP JCAP CFG 01 | Demandado/indiciado/causante: BANCO DE OCCIDENTE SA BANCARIA   | Demandado/indiciado/causante: MUNICIPIO DE MEDELLIN | Demandado/indiciado/causante: banco davivienda s.a | Demandado/indiciado/causante: LOGROS FACTORING COLOMBIA SA | Demandado/indiciado/causante: banco falabela | Demandado/indiciado/causante: serfinanza s.a | Defensor Privado: JEFFERSON  SALAZAR GUERRA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -10565,7 +10565,7 @@
       "idConexion": 172,
       "llaveProceso": "76001400301920250128001",
       "fechaProceso": "2026-10-14T00:00:00",
-      "fechaUltimaActuacion": "2026-12-02T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
       "despacho": "JUZGADO 015 CIVIL DEL CIRCUITO DE CALI ",
       "departamento": "VALLE DEL CAUCA",
       "sujetosProcesales": "Demandante: FIDEICOMISO ACADEMIA DE SOFWARE DE CALI | Demandado: CLARA INES OCAMPO VIVAS | Demandado: DANIEL GUSTAVOI QUINTERO OCAMPO ",
@@ -10625,7 +10625,7 @@
       "idConexion": 259,
       "llaveProceso": "11001418907720260238300",
       "fechaProceso": "2026-11-05T00:00:00",
-      "fechaUltimaActuacion": "2026-11-30T00:00:00",
+      "fechaUltimaActuacion": "2026-12-09T00:00:00",
       "despacho": "DESPACHO 077 - JUZGADO DE PEQUEÑAS CAUSAS - PROMISCUO / COMPETENCIA MÚLTIPLE - BOGOTÁ *",
       "departamento": "BOGOTÁ",
       "sujetosProcesales": "Demandante: LUMNI COLOMBIA S.A.S. | Demandado: SANTIAGO URREGO SALGADO | Demandado: MARIA CAMILA URREGO SALGADO ",
@@ -10685,7 +10685,7 @@
       "idConexion": 271,
       "llaveProceso": "05837333300220260027100",
       "fechaProceso": "2026-11-12T00:00:00",
-      "fechaUltimaActuacion": "2026-12-09T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
       "despacho": "JUZGADO 002 ADMINISTRATIVO  DE TURBO ",
       "departamento": "ANTIOQUIA",
       "sujetosProcesales": "Demandante: JOSE FREDYS RIVAS QUINTO | Demandado: UNIVERSIDAD NACIONAL DE COLOMBIA    | Tercero Vinculado: FONDO IPA DE EDUCACIÓN SUPERIOR - FUNDACIÓN ZIGMA | Tercero Vinculado: LUMNI COLOMBIA S.A.S ",
@@ -10792,12 +10792,12 @@
       "idProceso": 3297623131,
       "idConexion": 320,
       "llaveProceso": "05001400301920260189000",
-      "fechaProceso": null,
-      "fechaUltimaActuacion": null,
+      "fechaProceso": "2026-12-09T00:00:00",
+      "fechaUltimaActuacion": "2026-12-09T00:00:00",
       "despacho": "JUZGADO 019 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "--- [ PROCESO PRIVADO ] ---",
-      "esPrivado": true,
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: MIGUEL  MONTOYA RAMIREZ | Demandado/indiciado/causante: HECTOR RICARDO MONTOYA ESTRADA | Defensor Privado: DIEGO ANDRES DIAZ VEGA ",
+      "esPrivado": false,
       "cantFilas": -1
     },
     {
@@ -10816,12 +10816,12 @@
       "idProceso": 3297646381,
       "idConexion": 320,
       "llaveProceso": "05001400300120260194000",
-      "fechaProceso": null,
-      "fechaUltimaActuacion": null,
+      "fechaProceso": "2026-12-09T00:00:00",
+      "fechaUltimaActuacion": "2026-12-09T00:00:00",
       "despacho": "JUZGADO 001 CIVIL MUNICIPAL DE MEDELLÍN ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "--- [ PROCESO PRIVADO ] ---",
-      "esPrivado": true,
+      "sujetosProcesales": "Demandante/accionante: FIDEICOMISO ACADEMIA DE SOFTWARE DE ANTIOQUIA | Demandado/indiciado/causante: GLADYS MARYELY SEPULVEDA JIMENEZ | Demandado/indiciado/causante: ANDRES FELIPE SEPULVEDA JIMENEZ | Defensor Privado: DIEGO ANDRES DIAZ VEGA ",
+      "esPrivado": false,
       "cantFilas": -1
     },
     {
@@ -10834,6 +10834,30 @@
       "departamento": "VALLE DEL CAUCA",
       "sujetosProcesales": "--- [ PROCESO PRIVADO ] ---",
       "esPrivado": true,
+      "cantFilas": -1
+    },
+    {
+      "idProceso": 177402812,
+      "idConexion": 174,
+      "llaveProceso": "76001400301820260169400",
+      "fechaProceso": "2026-12-10T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
+      "despacho": "JUZGADO 018 CIVIL MUNICIPAL DE CALI ",
+      "departamento": "VALLE DEL CAUCA",
+      "sujetosProcesales": "Demandante: ASTORGA MANAGEMENTSAScomo mandatario en procuración del FIDEICOMISO ACADEMIA DE SOFTWARE DE CALI. | Demandado: APDO. DANIEL FELIPE MONTIEL VERA | Demandado: JUAN CARLOS FREYRE GARCIA | Demandado: JHON ALEX FREYRE NIÑO ",
+      "esPrivado": false,
+      "cantFilas": -1
+    },
+    {
+      "idProceso": 248009880,
+      "idConexion": 259,
+      "llaveProceso": "11001418901120260240600",
+      "fechaProceso": "2026-12-10T00:00:00",
+      "fechaUltimaActuacion": "2026-12-10T00:00:00",
+      "despacho": "JUZGADO 011 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE BOGOTÁ ",
+      "departamento": "BOGOTÁ",
+      "sujetosProcesales": "Demandante: LUMNI COLOMBIA S.A.S. | Demandado: JAIME ALEJANDRO MESA ",
+      "esPrivado": false,
       "cantFilas": -1
     }
   ],
@@ -97195,6 +97219,22 @@
         "cant": 2
       }
     ],
+    "177402812": [
+      {
+        "idRegActuacion": 1837470762,
+        "llaveProceso": "76001400301820260169400",
+        "consActuacion": 1,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": " Radicación de Proceso",
+        "anotacion": "Actuación de  Radicación de Proceso  realizada el 10/12/2026 a las 16:54:53",
+        "fechaInicial": "2026-12-10T00:00:00",
+        "fechaFinal": "2026-12-10T00:00:00",
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 1
+      }
+    ],
     "178373121": [
       {
         "idRegActuacion": 4011950061,
@@ -108271,6 +108311,20 @@
     ],
     "201078421": [
       {
+        "idRegActuacion": 4022315851,
+        "llaveProceso": "76001400300820240121700",
+        "consActuacion": 37,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Constancia secretarial",
+        "anotacion": "9700 - AUTO 16223 - Link Enviado a hmc.abogados.especialistas@gmail.com(EXPEDIENTE ELECTRONICO)",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 37
+      },
+      {
         "idRegActuacion": 4021017641,
         "llaveProceso": "76001400300820240121700",
         "consActuacion": 36,
@@ -108282,7 +108336,7 @@
         "fechaRegistro": "2026-12-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 4021017631,
@@ -108296,7 +108350,7 @@
         "fechaRegistro": "2026-12-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 4020892711,
@@ -108310,7 +108364,7 @@
         "fechaRegistro": "2026-12-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 4020208551,
@@ -108324,7 +108378,7 @@
         "fechaRegistro": "2026-12-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 4015383461,
@@ -108338,7 +108392,7 @@
         "fechaRegistro": "2026-11-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 4015383451,
@@ -108352,7 +108406,7 @@
         "fechaRegistro": "2026-11-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 4015275971,
@@ -108366,7 +108420,7 @@
         "fechaRegistro": "2026-11-27T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3993818701,
@@ -108380,7 +108434,7 @@
         "fechaRegistro": "2026-10-22T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3988450681,
@@ -108394,7 +108448,7 @@
         "fechaRegistro": "2026-10-14T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3988450671,
@@ -108408,7 +108462,7 @@
         "fechaRegistro": "2026-10-14T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3919399821,
@@ -108422,7 +108476,7 @@
         "fechaRegistro": "2026-06-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3342353941,
@@ -108436,7 +108490,7 @@
         "fechaRegistro": "2026-03-03T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3180373081,
@@ -108450,7 +108504,7 @@
         "fechaRegistro": "2026-02-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3180373071,
@@ -108464,7 +108518,7 @@
         "fechaRegistro": "2026-02-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3120386781,
@@ -108478,7 +108532,7 @@
         "fechaRegistro": "2026-02-18T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 3083153811,
@@ -108492,7 +108546,7 @@
         "fechaRegistro": "2026-02-17T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2832534571,
@@ -108506,7 +108560,7 @@
         "fechaRegistro": "2026-02-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2832534561,
@@ -108520,7 +108574,7 @@
         "fechaRegistro": "2026-02-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2832534551,
@@ -108534,7 +108588,7 @@
         "fechaRegistro": "2026-02-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2811215881,
@@ -108548,7 +108602,7 @@
         "fechaRegistro": "2026-02-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2809169441,
@@ -108562,7 +108616,7 @@
         "fechaRegistro": "2026-01-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2809169431,
@@ -108576,7 +108630,7 @@
         "fechaRegistro": "2026-01-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2516990421,
@@ -108590,7 +108644,7 @@
         "fechaRegistro": "2025-12-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 2495437591,
@@ -108604,7 +108658,7 @@
         "fechaRegistro": "2025-12-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1743569001,
@@ -108618,7 +108672,7 @@
         "fechaRegistro": "2025-06-24T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1740150861,
@@ -108632,7 +108686,7 @@
         "fechaRegistro": "2025-06-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1740150851,
@@ -108646,7 +108700,7 @@
         "fechaRegistro": "2025-06-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1737316011,
@@ -108660,7 +108714,7 @@
         "fechaRegistro": "2025-06-11T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736739531,
@@ -108674,7 +108728,7 @@
         "fechaRegistro": "2025-06-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451411,
@@ -108688,7 +108742,7 @@
         "fechaRegistro": "2025-03-28T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451401,
@@ -108702,7 +108756,7 @@
         "fechaRegistro": "2025-03-28T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451391,
@@ -108716,7 +108770,7 @@
         "fechaRegistro": "2024-12-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451381,
@@ -108730,7 +108784,7 @@
         "fechaRegistro": "2024-12-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451371,
@@ -108744,7 +108798,7 @@
         "fechaRegistro": "2024-12-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451361,
@@ -108758,7 +108812,7 @@
         "fechaRegistro": "2024-12-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       },
       {
         "idRegActuacion": 1736451351,
@@ -108772,7 +108826,7 @@
         "fechaRegistro": "2024-12-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 36
+        "cant": 37
       }
     ],
     "201823410": [
@@ -135448,6 +135502,62 @@
     ],
     "247462860": [
       {
+        "idRegActuacion": 2920826830,
+        "llaveProceso": "11001418907720260238300",
+        "consActuacion": 9,
+        "fechaActuacion": "2026-12-09T00:00:00",
+        "actuacion": "Fijacion estado",
+        "anotacion": "Actuación registrada el 09/12/2026 a las 17:57:58.",
+        "fechaInicial": "2026-12-10T00:00:00",
+        "fechaFinal": "2026-12-10T00:00:00",
+        "fechaRegistro": "2026-12-09T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 9
+      },
+      {
+        "idRegActuacion": 2920826820,
+        "llaveProceso": "11001418907720260238300",
+        "consActuacion": 8,
+        "fechaActuacion": "2026-12-09T00:00:00",
+        "actuacion": "Auto ordena oficiar",
+        "anotacion": null,
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-09T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 9
+      },
+      {
+        "idRegActuacion": 2920826810,
+        "llaveProceso": "11001418907720260238300",
+        "consActuacion": 7,
+        "fechaActuacion": "2026-12-09T00:00:00",
+        "actuacion": "Fijacion estado",
+        "anotacion": "Actuación registrada el 09/12/2026 a las 17:57:34.",
+        "fechaInicial": "2026-12-10T00:00:00",
+        "fechaFinal": "2026-12-10T00:00:00",
+        "fechaRegistro": "2026-12-09T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 9
+      },
+      {
+        "idRegActuacion": 2920826800,
+        "llaveProceso": "11001418907720260238300",
+        "consActuacion": 6,
+        "fechaActuacion": "2026-12-09T00:00:00",
+        "actuacion": "Auto libra mandamiento ejecutivo",
+        "anotacion": null,
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-09T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 9
+      },
+      {
         "idRegActuacion": 2917498270,
         "llaveProceso": "11001418907720260238300",
         "consActuacion": 5,
@@ -135459,7 +135569,7 @@
         "fechaRegistro": "2026-11-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 9
       },
       {
         "idRegActuacion": 2914654250,
@@ -135473,7 +135583,7 @@
         "fechaRegistro": "2026-11-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 9
       },
       {
         "idRegActuacion": 2914654240,
@@ -135487,7 +135597,7 @@
         "fechaRegistro": "2026-11-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 9
       },
       {
         "idRegActuacion": 2909637500,
@@ -135501,7 +135611,7 @@
         "fechaRegistro": "2026-11-05T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 9
       },
       {
         "idRegActuacion": 2909458560,
@@ -135515,7 +135625,7 @@
         "fechaRegistro": "2026-11-05T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 9
       }
     ],
     "247564260": [
@@ -135594,6 +135704,20 @@
     ],
     "247597460": [
       {
+        "idRegActuacion": 2921226940,
+        "llaveProceso": "05837333300220260027100",
+        "consActuacion": 10,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Recibe memoriales online a la secretaria",
+        "anotacion": "LMC-Accionante solicita información frente a la tutela",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 10
+      },
+      {
         "idRegActuacion": 2920594870,
         "llaveProceso": "05837333300220260027100",
         "consActuacion": 9,
@@ -135605,7 +135729,7 @@
         "fechaRegistro": "2026-12-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2920594860,
@@ -135619,7 +135743,7 @@
         "fechaRegistro": "2026-12-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2916676640,
@@ -135633,7 +135757,7 @@
         "fechaRegistro": "2026-11-26T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2916676630,
@@ -135647,7 +135771,7 @@
         "fechaRegistro": "2026-11-26T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2915284990,
@@ -135661,7 +135785,7 @@
         "fechaRegistro": "2026-11-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2912288940,
@@ -135675,7 +135799,7 @@
         "fechaRegistro": "2026-11-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2912269580,
@@ -135689,7 +135813,7 @@
         "fechaRegistro": "2026-11-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2912213370,
@@ -135703,7 +135827,7 @@
         "fechaRegistro": "2026-11-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       },
       {
         "idRegActuacion": 2912169680,
@@ -135717,7 +135841,7 @@
         "fechaRegistro": "2026-11-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 9
+        "cant": 10
       }
     ],
     "247628130": [
@@ -135803,6 +135927,36 @@
         "fechaInicial": "2026-12-03T00:00:00",
         "fechaFinal": "2026-12-03T00:00:00",
         "fechaRegistro": "2026-12-03T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 2
+      }
+    ],
+    "248009880": [
+      {
+        "idRegActuacion": 2921011910,
+        "llaveProceso": "11001418901120260240600",
+        "consActuacion": 2,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Al Despacho Por Reparto",
+        "anotacion": null,
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 2
+      },
+      {
+        "idRegActuacion": 2921011900,
+        "llaveProceso": "11001418901120260240600",
+        "consActuacion": 1,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": " Radicación de Proceso",
+        "anotacion": "Actuación de  Radicación de Proceso  realizada el 10/12/2026 a las 10:21:52",
+        "fechaInicial": "2026-12-10T00:00:00",
+        "fechaFinal": "2026-12-10T00:00:00",
+        "fechaRegistro": "2026-12-10T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
         "cant": 2
@@ -148118,6 +148272,62 @@
     ],
     "3240509491": [
       {
+        "idRegActuacion": 4021989161,
+        "llaveProceso": "76001418900920260001300",
+        "consActuacion": 128919009,
+        "fechaActuacion": "2026-12-11T00:00:00",
+        "actuacion": "Fijacion Estado",
+        "anotacion": "",
+        "fechaInicial": "2026-12-11T00:00:00",
+        "fechaFinal": "2026-12-11T00:00:00",
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 15
+      },
+      {
+        "idRegActuacion": 4021988141,
+        "llaveProceso": "76001418900920260001300",
+        "consActuacion": 128918905,
+        "fechaActuacion": "2026-12-11T00:00:00",
+        "actuacion": "Fijacion Estado",
+        "anotacion": "",
+        "fechaInicial": "2026-12-11T00:00:00",
+        "fechaFinal": "2026-12-11T00:00:00",
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 15
+      },
+      {
+        "idRegActuacion": 4021989151,
+        "llaveProceso": "76001418900920260001300",
+        "consActuacion": 128919008,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Auto Decide",
+        "anotacion": "",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 15
+      },
+      {
+        "idRegActuacion": 4021988131,
+        "llaveProceso": "76001418900920260001300",
+        "consActuacion": 128918904,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Auto Decide Apelacion O Recursos",
+        "anotacion": "",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 15
+      },
+      {
         "idRegActuacion": 3993612371,
         "llaveProceso": "76001418900920260001300",
         "consActuacion": 126749888,
@@ -148129,7 +148339,7 @@
         "fechaRegistro": "2026-10-22T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 3993612361,
@@ -148143,7 +148353,7 @@
         "fechaRegistro": "2026-10-22T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 3924676961,
@@ -148157,7 +148367,7 @@
         "fechaRegistro": "2026-06-24T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 3918874051,
@@ -148171,7 +148381,7 @@
         "fechaRegistro": "2026-06-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 3918874041,
@@ -148185,7 +148395,7 @@
         "fechaRegistro": "2026-06-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 3522489391,
@@ -148199,7 +148409,7 @@
         "fechaRegistro": "2026-04-29T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 3522489381,
@@ -148213,7 +148423,7 @@
         "fechaRegistro": "2026-04-29T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 2997131681,
@@ -148227,7 +148437,7 @@
         "fechaRegistro": "2026-02-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 2997131201,
@@ -148241,7 +148451,7 @@
         "fechaRegistro": "2026-02-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 2997131671,
@@ -148255,7 +148465,7 @@
         "fechaRegistro": "2026-02-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 11
+        "cant": 15
       },
       {
         "idRegActuacion": 2997131191,
@@ -148269,7 +148479,7 @@
         "fechaRegistro": "2026-02-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 11
+        "cant": 15
       }
     ],
     "3241020051": [],
@@ -156897,6 +157107,20 @@
     ],
     "3247467071": [
       {
+        "idRegActuacion": 4022393001,
+        "llaveProceso": "05001400303220260046000",
+        "consActuacion": 128951711,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Envía Para Ejecución Civil",
+        "anotacion": "",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 21
+      },
+      {
         "idRegActuacion": 3945697821,
         "llaveProceso": "05001400303220260046000",
         "consActuacion": 123139976,
@@ -156908,7 +157132,7 @@
         "fechaRegistro": "2026-08-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3945697111,
@@ -156922,7 +157146,7 @@
         "fechaRegistro": "2026-08-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3944299581,
@@ -156936,7 +157160,7 @@
         "fechaRegistro": "2026-07-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3939171581,
@@ -156950,7 +157174,7 @@
         "fechaRegistro": "2026-07-22T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3938236411,
@@ -156964,7 +157188,7 @@
         "fechaRegistro": "2026-07-21T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3931618951,
@@ -156978,21 +157202,7 @@
         "fechaRegistro": "2026-07-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
-      },
-      {
-        "idRegActuacion": 3931618941,
-        "llaveProceso": "05001400303220260046000",
-        "consActuacion": 122097691,
-        "fechaActuacion": "2026-07-07T00:00:00",
-        "actuacion": "Auto Decide Liquidación De Costas",
-        "anotacion": "Aprueba liquidación de costas",
-        "fechaInicial": null,
-        "fechaFinal": null,
-        "fechaRegistro": "2026-07-07T00:00:00",
-        "codRegla": "00                              ",
-        "conDocumentos": true,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3931618771,
@@ -157006,21 +157216,7 @@
         "fechaRegistro": "2026-07-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
-      },
-      {
-        "idRegActuacion": 3931618761,
-        "llaveProceso": "05001400303220260046000",
-        "consActuacion": 122097673,
-        "fechaActuacion": "2026-07-07T00:00:00",
-        "actuacion": "Auto Ordena Seguir Adelante Ejecucion",
-        "anotacion": "Ordena seguir adelante con la ejecución",
-        "fechaInicial": null,
-        "fechaFinal": null,
-        "fechaRegistro": "2026-07-07T00:00:00",
-        "codRegla": "00                              ",
-        "conDocumentos": true,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3931618631,
@@ -157034,7 +157230,35 @@
         "fechaRegistro": "2026-07-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
+      },
+      {
+        "idRegActuacion": 3931618941,
+        "llaveProceso": "05001400303220260046000",
+        "consActuacion": 122097691,
+        "fechaActuacion": "2026-07-07T00:00:00",
+        "actuacion": "Auto Decide Liquidación De Costas",
+        "anotacion": "Aprueba liquidación de costas",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-07-07T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 21
+      },
+      {
+        "idRegActuacion": 3931618761,
+        "llaveProceso": "05001400303220260046000",
+        "consActuacion": 122097673,
+        "fechaActuacion": "2026-07-07T00:00:00",
+        "actuacion": "Auto Ordena Seguir Adelante Ejecucion",
+        "anotacion": "Ordena seguir adelante con la ejecución",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-07-07T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 21
       },
       {
         "idRegActuacion": 3931618621,
@@ -157048,7 +157272,7 @@
         "fechaRegistro": "2026-07-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3922191871,
@@ -157062,7 +157286,7 @@
         "fechaRegistro": "2026-06-21T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3919767571,
@@ -157076,7 +157300,7 @@
         "fechaRegistro": "2026-06-17T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3914504951,
@@ -157090,7 +157314,7 @@
         "fechaRegistro": "2026-06-05T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3913106471,
@@ -157104,7 +157328,7 @@
         "fechaRegistro": "2026-06-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3636367561,
@@ -157118,21 +157342,7 @@
         "fechaRegistro": "2026-05-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
-      },
-      {
-        "idRegActuacion": 3636367551,
-        "llaveProceso": "05001400303220260046000",
-        "consActuacion": 93794054,
-        "fechaActuacion": "2026-05-04T00:00:00",
-        "actuacion": "Auto Requiere",
-        "anotacion": "",
-        "fechaInicial": null,
-        "fechaFinal": null,
-        "fechaRegistro": "2026-05-04T00:00:00",
-        "codRegla": "00                              ",
-        "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3636367441,
@@ -157146,7 +157356,21 @@
         "fechaRegistro": "2026-05-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
+      },
+      {
+        "idRegActuacion": 3636367551,
+        "llaveProceso": "05001400303220260046000",
+        "consActuacion": 93794054,
+        "fechaActuacion": "2026-05-04T00:00:00",
+        "actuacion": "Auto Requiere",
+        "anotacion": "",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-05-04T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 21
       },
       {
         "idRegActuacion": 3636367431,
@@ -157160,7 +157384,7 @@
         "fechaRegistro": "2026-05-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       },
       {
         "idRegActuacion": 3440442171,
@@ -157174,7 +157398,7 @@
         "fechaRegistro": "2026-03-25T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 20
+        "cant": 21
       }
     ],
     "3247473841": [
@@ -167153,6 +167377,20 @@
     ],
     "3251302441": [
       {
+        "idRegActuacion": 4022215561,
+        "llaveProceso": "05001400301620230131700",
+        "consActuacion": 128937201,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Agregar Memorial",
+        "anotacion": "OE FL2 comunicado respuesta a oficio Nu Colombia Compañía de Financiamiento MR ",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 55
+      },
+      {
         "idRegActuacion": 4020592091,
         "llaveProceso": "05001400301620230131700",
         "consActuacion": 128807134,
@@ -167164,7 +167402,7 @@
         "fechaRegistro": "2026-12-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 4017534631,
@@ -167178,7 +167416,7 @@
         "fechaRegistro": "2026-12-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 4017534621,
@@ -167192,7 +167430,7 @@
         "fechaRegistro": "2026-12-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3990240951,
@@ -167206,7 +167444,7 @@
         "fechaRegistro": "2026-10-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3990238171,
@@ -167220,7 +167458,7 @@
         "fechaRegistro": "2026-10-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3990157231,
@@ -167234,7 +167472,7 @@
         "fechaRegistro": "2026-10-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3990155251,
@@ -167248,7 +167486,7 @@
         "fechaRegistro": "2026-10-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3988010011,
@@ -167262,7 +167500,7 @@
         "fechaRegistro": "2026-10-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3987846261,
@@ -167276,7 +167514,7 @@
         "fechaRegistro": "2026-10-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3987733821,
@@ -167290,7 +167528,7 @@
         "fechaRegistro": "2026-10-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3985171471,
@@ -167304,7 +167542,7 @@
         "fechaRegistro": "2026-10-08T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3983503461,
@@ -167318,7 +167556,7 @@
         "fechaRegistro": "2026-10-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3983250081,
@@ -167332,7 +167570,7 @@
         "fechaRegistro": "2026-10-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3980825111,
@@ -167346,7 +167584,7 @@
         "fechaRegistro": "2026-10-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3978594861,
@@ -167360,7 +167598,7 @@
         "fechaRegistro": "2026-09-29T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3978591451,
@@ -167374,7 +167612,7 @@
         "fechaRegistro": "2026-09-29T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3977782721,
@@ -167388,7 +167626,7 @@
         "fechaRegistro": "2026-09-28T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3975875801,
@@ -167402,7 +167640,7 @@
         "fechaRegistro": "2026-09-24T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3975245551,
@@ -167416,7 +167654,7 @@
         "fechaRegistro": "2026-09-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3975245541,
@@ -167430,7 +167668,7 @@
         "fechaRegistro": "2026-09-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3959014821,
@@ -167444,7 +167682,7 @@
         "fechaRegistro": "2026-08-26T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517061,
@@ -167458,7 +167696,7 @@
         "fechaRegistro": "2026-02-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517051,
@@ -167472,7 +167710,7 @@
         "fechaRegistro": "2026-02-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517041,
@@ -167486,7 +167724,7 @@
         "fechaRegistro": "2026-01-22T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517031,
@@ -167500,7 +167738,7 @@
         "fechaRegistro": "2026-01-14T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517021,
@@ -167514,7 +167752,7 @@
         "fechaRegistro": "2025-05-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517011,
@@ -167528,7 +167766,7 @@
         "fechaRegistro": "2025-05-28T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477517001,
@@ -167542,7 +167780,7 @@
         "fechaRegistro": "2025-05-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516991,
@@ -167556,7 +167794,7 @@
         "fechaRegistro": "2025-05-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516981,
@@ -167570,7 +167808,7 @@
         "fechaRegistro": "2025-04-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516971,
@@ -167584,7 +167822,7 @@
         "fechaRegistro": "2025-03-25T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516961,
@@ -167598,7 +167836,7 @@
         "fechaRegistro": "2025-03-25T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516951,
@@ -167612,7 +167850,7 @@
         "fechaRegistro": "2025-03-25T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516941,
@@ -167626,7 +167864,7 @@
         "fechaRegistro": "2025-03-25T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516931,
@@ -167640,7 +167878,7 @@
         "fechaRegistro": "2025-02-13T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516921,
@@ -167654,7 +167892,7 @@
         "fechaRegistro": "2024-10-17T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516911,
@@ -167668,7 +167906,7 @@
         "fechaRegistro": "2024-10-15T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516901,
@@ -167682,7 +167920,7 @@
         "fechaRegistro": "2024-10-15T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       },
       {
         "idRegActuacion": 3477516891,
@@ -167696,21 +167934,7 @@
         "fechaRegistro": "2024-08-29T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 54
-      },
-      {
-        "idRegActuacion": 3477516881,
-        "llaveProceso": "05001400301620230131700",
-        "consActuacion": 77963946,
-        "fechaActuacion": "2024-07-08T00:00:00",
-        "actuacion": "Recepción Memorial",
-        "anotacion": "RENUNCIA PODER",
-        "fechaInicial": "1900-01-01T00:00:00",
-        "fechaFinal": "1900-01-01T00:00:00",
-        "fechaRegistro": "2024-07-08T00:00:00",
-        "codRegla": "00                              ",
-        "conDocumentos": false,
-        "cant": 54
+        "cant": 55
       }
     ],
     "3251311631": [
@@ -168461,6 +168685,20 @@
     ],
     "3251312941": [
       {
+        "idRegActuacion": 4021973751,
+        "llaveProceso": "05001400302820230136400",
+        "consActuacion": 128917455,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Constancia Secretarial",
+        "anotacion": "OFICIO DILIGENCIADO: SE INCORPORA AUTO DEBIDAMENTE DILIGENCIADO.",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 46
+      },
+      {
         "idRegActuacion": 4014518411,
         "llaveProceso": "05001400302820230136400",
         "consActuacion": 128364830,
@@ -168472,7 +168710,7 @@
         "fechaRegistro": "2026-11-27T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 4011218861,
@@ -168486,7 +168724,7 @@
         "fechaRegistro": "2026-11-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 4011216511,
@@ -168500,7 +168738,7 @@
         "fechaRegistro": "2026-11-23T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 4008300331,
@@ -168514,7 +168752,7 @@
         "fechaRegistro": "2026-11-17T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 4004269201,
@@ -168528,7 +168766,7 @@
         "fechaRegistro": "2026-11-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 4004269191,
@@ -168542,7 +168780,7 @@
         "fechaRegistro": "2026-11-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": true,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3979300881,
@@ -168556,7 +168794,7 @@
         "fechaRegistro": "2026-09-30T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691081,
@@ -168570,7 +168808,7 @@
         "fechaRegistro": "2026-02-27T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691071,
@@ -168584,7 +168822,7 @@
         "fechaRegistro": "2026-02-27T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691061,
@@ -168598,7 +168836,7 @@
         "fechaRegistro": "2026-02-18T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691051,
@@ -168612,7 +168850,7 @@
         "fechaRegistro": "2026-02-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691041,
@@ -168626,7 +168864,7 @@
         "fechaRegistro": "2026-02-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691031,
@@ -168640,7 +168878,7 @@
         "fechaRegistro": "2026-01-22T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691021,
@@ -168654,7 +168892,7 @@
         "fechaRegistro": "2026-01-14T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691011,
@@ -168668,7 +168906,7 @@
         "fechaRegistro": "2025-12-09T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477691001,
@@ -168682,7 +168920,7 @@
         "fechaRegistro": "2025-03-28T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690991,
@@ -168696,7 +168934,7 @@
         "fechaRegistro": "2025-03-28T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690981,
@@ -168710,7 +168948,7 @@
         "fechaRegistro": "2025-03-10T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690971,
@@ -168724,7 +168962,7 @@
         "fechaRegistro": "2025-03-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690961,
@@ -168738,7 +168976,7 @@
         "fechaRegistro": "2025-03-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690951,
@@ -168752,7 +168990,7 @@
         "fechaRegistro": "2024-12-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690941,
@@ -168766,7 +169004,7 @@
         "fechaRegistro": "2024-09-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690931,
@@ -168780,7 +169018,7 @@
         "fechaRegistro": "2024-09-16T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690921,
@@ -168794,7 +169032,7 @@
         "fechaRegistro": "2024-08-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690911,
@@ -168808,7 +169046,7 @@
         "fechaRegistro": "2024-08-12T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690901,
@@ -168822,7 +169060,7 @@
         "fechaRegistro": "2024-06-24T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690891,
@@ -168836,7 +169074,7 @@
         "fechaRegistro": "2024-06-24T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690881,
@@ -168850,7 +169088,7 @@
         "fechaRegistro": "2024-06-07T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690871,
@@ -168864,7 +169102,7 @@
         "fechaRegistro": "2024-05-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690861,
@@ -168878,7 +169116,7 @@
         "fechaRegistro": "2024-05-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690851,
@@ -168892,7 +169130,7 @@
         "fechaRegistro": "2024-05-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690841,
@@ -168906,7 +169144,7 @@
         "fechaRegistro": "2024-05-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690831,
@@ -168920,7 +169158,7 @@
         "fechaRegistro": "2024-05-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690821,
@@ -168934,7 +169172,7 @@
         "fechaRegistro": "2024-05-20T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690811,
@@ -168948,7 +169186,7 @@
         "fechaRegistro": "2024-04-03T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690801,
@@ -168962,7 +169200,7 @@
         "fechaRegistro": "2024-04-03T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690791,
@@ -168976,7 +169214,7 @@
         "fechaRegistro": "2024-02-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690781,
@@ -168990,7 +169228,7 @@
         "fechaRegistro": "2024-02-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       },
       {
         "idRegActuacion": 3477690771,
@@ -169004,21 +169242,7 @@
         "fechaRegistro": "2023-10-06T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 45
-      },
-      {
-        "idRegActuacion": 3477690761,
-        "llaveProceso": "05001400302820230136400",
-        "consActuacion": 77981337,
-        "fechaActuacion": "2023-10-06T00:00:00",
-        "actuacion": "Auto Decreta Embargo",
-        "anotacion": "COMUNICAR A TRANSUNIÓN COLOMBIA S.A  Y A LA EPS SURAMERICANA S.A PARA QUE PROPORCIONEN INFORMACION, COMUNÍQUESE LO ANTERIOR PARA SU CUMPLIMIENTO Y SIN NECESIDAD DE REMISIÓN DE OFICIO, BASTANDO ÚNICAMENTE CON ESTA PROVIDENCIA, ORDENA COMPARTIR EXPEDIENTE",
-        "fechaInicial": "1900-01-01T00:00:00",
-        "fechaFinal": "1900-01-01T00:00:00",
-        "fechaRegistro": "2023-10-06T00:00:00",
-        "codRegla": "00                              ",
-        "conDocumentos": false,
-        "cant": 45
+        "cant": 46
       }
     ],
     "3251313701": [
@@ -194117,6 +194341,20 @@
     ],
     "3295112221": [
       {
+        "idRegActuacion": 4022348621,
+        "llaveProceso": "76001400301920250128001",
+        "consActuacion": 6,
+        "fechaActuacion": "2026-12-10T00:00:00",
+        "actuacion": "Recepción memorial",
+        "anotacion": "SOLICITUD DEVOLUCIÓN EXPEDIENTE",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-10T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": false,
+        "cant": 6
+      },
+      {
         "idRegActuacion": 4018182641,
         "llaveProceso": "76001400301920250128001",
         "consActuacion": 5,
@@ -194128,7 +194366,7 @@
         "fechaRegistro": "2026-12-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 6
       },
       {
         "idRegActuacion": 4018182631,
@@ -194142,7 +194380,7 @@
         "fechaRegistro": "2026-12-02T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 6
       },
       {
         "idRegActuacion": 4000693061,
@@ -194156,7 +194394,7 @@
         "fechaRegistro": "2026-11-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 6
       },
       {
         "idRegActuacion": 4000693051,
@@ -194170,7 +194408,7 @@
         "fechaRegistro": "2026-11-04T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 6
       },
       {
         "idRegActuacion": 3998891071,
@@ -194184,7 +194422,7 @@
         "fechaRegistro": "2026-10-14T00:00:00",
         "codRegla": "00                              ",
         "conDocumentos": false,
-        "cant": 5
+        "cant": 6
       }
     ],
     "3295182511": [],
@@ -194395,7 +194633,22 @@
         "cant": 1
       }
     ],
-    "3297623131": [],
+    "3297623131": [
+      {
+        "idRegActuacion": 4021183141,
+        "llaveProceso": "05001400301920260189000",
+        "consActuacion": 128851784,
+        "fechaActuacion": "2026-12-09T00:00:00",
+        "actuacion": "Radicación Y Reparto",
+        "anotacion": "ACTUACIÓN RADICACIÓN Y REPARTO",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-09T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 1
+      }
+    ],
     "3297625771": [],
     "3297627851": [
       {
@@ -194429,6 +194682,21 @@
         "cant": 1
       }
     ],
-    "3297646381": []
+    "3297646381": [
+      {
+        "idRegActuacion": 4021392231,
+        "llaveProceso": "05001400300120260194000",
+        "consActuacion": 128869588,
+        "fechaActuacion": "2026-12-09T00:00:00",
+        "actuacion": "Radicación Y Reparto",
+        "anotacion": "ACTUACIÓN RADICACIÓN Y REPARTO",
+        "fechaInicial": null,
+        "fechaFinal": null,
+        "fechaRegistro": "2026-12-09T00:00:00",
+        "codRegla": "00                              ",
+        "conDocumentos": true,
+        "cant": 1
+      }
+    ]
   }
 }
