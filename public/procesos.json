@@ -668,7 +668,7 @@
       "fechaUltimaActuacion": "2022-12-16T00:00:00",
       "despacho": "JUZGADO 011 CIVIL MUNICIPAL DE CALI ",
       "departamento": "VALLE DEL CAUCA",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE | Demandado: AIDA ISABEL DUQUE DELGADO | Demandado: DAVID ALEJANDRO ORTIZ DUQUE ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE | Demandado: DAVID ALEJANDRO ORTIZ DUQUE | Demandado: AIDA ISABEL DUQUE DELGADO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -824,7 +824,7 @@
       "fechaUltimaActuacion": "2026-02-09T00:00:00",
       "despacho": "JUZGADO 001 CIVIL MUNICIPAL DE MADRID ",
       "departamento": "CUNDINAMARCA",
-      "sujetosProcesales": "Demandante/accionante: FUNDACIÓN CODERISE EN LIQUIDACIÓN | Demandado/indiciado/causante: mARCELA DEL PILAR SOLER CHAVARRO  \r\n\t\t\t\t\t | Demandado/indiciado/causante: JOSE NICOLAS SOLER CHAVARRO  \r\n\t\t\t\t\t | Defensor Privado: DANIEL FELIPE MONTIEL\r\n\t\t\t\t\tVERA ",
+      "sujetosProcesales": "Demandante/accionante: FUNDACIÓN CODERISE EN LIQUIDACIÓN | Demandado/indiciado/causante: JOSE NICOLAS SOLER CHAVARRO  \r\n\t\t\t\t\t | Demandado/indiciado/causante: mARCELA DEL PILAR SOLER CHAVARRO  \r\n\t\t\t\t\t | Defensor Privado: DANIEL FELIPE MONTIEL\r\n\t\t\t\t\tVERA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -836,7 +836,7 @@
       "fechaUltimaActuacion": "2026-09-14T00:00:00",
       "despacho": "DESPACHO 002 - JUZGADO MUNICIPAL - CIVIL - MADRID *",
       "departamento": "CUNDINAMARCA",
-      "sujetosProcesales": "Demandante/accionante: FUNDACIÓN CODERISE EN LIQUIDACIÓN | Demandado/indiciado/causante: ANGUI YESELI CLAVIJO GUTIERREZ  \r\n\t\t\t\t\t | Demandado/indiciado/causante: WILLIAM ANDRES RODRIGUEZ BORJA  \r\n\t\t\t\t\t | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
+      "sujetosProcesales": "Demandante/accionante: FUNDACIÓN CODERISE EN LIQUIDACIÓN | Demandado/indiciado/causante: WILLIAM ANDRES RODRIGUEZ BORJA  \r\n\t\t\t\t\t | Demandado/indiciado/causante: ANGUI YESELI CLAVIJO GUTIERREZ  \r\n\t\t\t\t\t | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -872,7 +872,7 @@
       "fechaUltimaActuacion": "2026-03-12T00:00:00",
       "despacho": "JUZGADO 001 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE SANTA MARTA ",
       "departamento": "MAGDALENA",
-      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: WILLIAM  CONTRERAS BAYONA  \r\n\t\t\t\t\t | Demandado/indiciado/causante: DAIVER DANIEL CONTRERAS\r\n\t\t\t\t\tPLATA | Defensor Privado: WILLIAM ALBERTO FURNIELES\r\n\t\t\t\t\tROMERO ",
+      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: DAIVER DANIEL CONTRERAS\r\n\t\t\t\t\tPLATA | Demandado/indiciado/causante: WILLIAM  CONTRERAS BAYONA  \r\n\t\t\t\t\t | Defensor Privado: WILLIAM ALBERTO FURNIELES\r\n\t\t\t\t\tROMERO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -896,7 +896,7 @@
       "fechaUltimaActuacion": "2023-03-04T00:00:00",
       "despacho": "JUZGADO 001 CIVIL MUNICIPAL DE DOSQUEBRADAS ",
       "departamento": "RISARALDA",
-      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: camilo andres morales\r\n\t\t\t\t\tsalcedo | Demandado/indiciado/causante: liliana  salcedo\r\n\t\t\t\t\truiz | Defensor Público o de Oficio: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
+      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: liliana  salcedo\r\n\t\t\t\t\truiz | Demandado/indiciado/causante: camilo andres morales\r\n\t\t\t\t\tsalcedo | Defensor Público o de Oficio: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -932,7 +932,7 @@
       "fechaUltimaActuacion": "2026-02-17T00:00:00",
       "despacho": "DESPACHO 000 - CORTE SUPREMA DE JUSTICIA - CIVIL - BOGOTÁ *",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: JUZGADO TRECE CIVIL DEL CIRCUITO DE CALI | Tercero Interviniente: JUZGADO QUINCE CIVIL MUNICIPAL DE CALI | Tercero Interviniente: HOMERO MORA INSUASTY | Tercero Interviniente: TODAS LAS PERSONAS QUE INTERVIENEN DENTRO DEL PROCESO EJECUTIVO DISTINGUIDO CON RADICADO NO. 760014003015-2022- 00858-01, PROMOVIDO POR LA AQUÍ ACCIONANTE CONTRA PAULO SOTELO Y JHON MARIO GÓMEZ | APODERADO: DIEGO ANDRES DIAZ VEGA | DESPACHO ORIGEN: SALA CIVIL DEL TRIBUNAL SUPERIOR DEL DISTRITO JUDICIAL DE CALI ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: JUZGADO TRECE CIVIL DEL CIRCUITO DE CALI | Tercero Interviniente: TODAS LAS PERSONAS QUE INTERVIENEN DENTRO DEL PROCESO EJECUTIVO DISTINGUIDO CON RADICADO NO. 760014003015-2022- 00858-01, PROMOVIDO POR LA AQUÍ ACCIONANTE CONTRA PAULO SOTELO Y JHON MARIO GÓMEZ | Tercero Interviniente: HOMERO MORA INSUASTY | Tercero Interviniente: JUZGADO QUINCE CIVIL MUNICIPAL DE CALI | APODERADO: DIEGO ANDRES DIAZ VEGA | DESPACHO ORIGEN: SALA CIVIL DEL TRIBUNAL SUPERIOR DEL DISTRITO JUDICIAL DE CALI ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -1004,7 +1004,7 @@
       "fechaUltimaActuacion": "2026-07-23T00:00:00",
       "despacho": "JUZGADO 045 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: CODERISE INTERNATIONAL | Demandado: ISABEL CRISTINA GIRALDO | Demandado: OSCAR FELIPE LEON GIRALDO ",
+      "sujetosProcesales": "Demandante: CODERISE INTERNATIONAL | Demandado: OSCAR FELIPE LEON GIRALDO | Demandado: ISABEL CRISTINA GIRALDO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -1256,7 +1256,7 @@
       "fechaUltimaActuacion": "2026-07-07T00:00:00",
       "despacho": "JUZGADO 067 CIVIL MUNICIPAL DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: DANILO ROMERO BELTRAN | Demandado: ROSA ELVINIA  BELTRAN GALEANO ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: ROSA ELVINIA  BELTRAN GALEANO | Demandado: DANILO ROMERO BELTRAN ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -1760,7 +1760,7 @@
       "fechaUltimaActuacion": "2026-09-02T00:00:00",
       "despacho": "JUZGADO 018 CIVIL MUNICIPAL DE EJECUCIÓN DE SENTENCIAS DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE- | Demandado: NORIED PEREZ DE VALENCIA | Demandado: LAURA LILIANA PEREZ VALENCIA ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE- | Demandado: LAURA LILIANA PEREZ VALENCIA | Demandado: NORIED PEREZ DE VALENCIA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -1868,7 +1868,7 @@
       "fechaUltimaActuacion": "2026-10-06T00:00:00",
       "despacho": "JUZGADO 019 CIVIL MUNICIPAL DE EJECUCIÓN DE SENTENCIAS DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACIÓN CODERISE  EM LIQUIDACIÓN | Demandado: DORIS AIDE MEDINA ARDILA | Demandado: ALEJANDRO MOGOLLON MEDINA ",
+      "sujetosProcesales": "Demandante: FUNDACIÓN CODERISE  EM LIQUIDACIÓN | Demandado: ALEJANDRO MOGOLLON MEDINA | Demandado: DORIS AIDE MEDINA ARDILA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -2096,7 +2096,7 @@
       "fechaUltimaActuacion": "2026-11-24T00:00:00",
       "despacho": "JUZGADO 039 CIVIL MUNICIPAL DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE- | Demandado: LUZ MARITZA ROMERO CEPEDA | Demandado: MARIANA PLAZAS ROMERO ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE- | Demandado: MARIANA PLAZAS ROMERO | Demandado: LUZ MARITZA ROMERO CEPEDA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -2324,7 +2324,7 @@
       "fechaUltimaActuacion": "2025-12-12T00:00:00",
       "despacho": "JUZGADO 030 CIVIL MUNICIPAL DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: JAVIER GUTIERREZ | Demandado: JENNIFER GUTIERREZ CRUZ ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: JENNIFER GUTIERREZ CRUZ | Demandado: JAVIER GUTIERREZ ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -2744,7 +2744,7 @@
       "fechaUltimaActuacion": "2023-10-11T00:00:00",
       "despacho": "JUZGADO 010 CIVIL MUNICIPAL DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: DANIEL ALFREDO TORRES\r\n\t\t\t\t\tMATOS | Demandado/indiciado/causante: OMAR ENRIQUE TORRES\r\n\t\t\t\t\tMATOS (Emplazado) | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
+      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: OMAR ENRIQUE TORRES\r\n\t\t\t\t\tMATOS (Emplazado) | Demandado/indiciado/causante: DANIEL ALFREDO TORRES\r\n\t\t\t\t\tMATOS | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -2792,7 +2792,7 @@
       "fechaUltimaActuacion": "2023-12-15T00:00:00",
       "despacho": "JUZGADO 011 CIVIL MUNICIPAL DE BOGOTÁ ",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: wilman  Hernán\r\n\t\t\t\t\tLópez | Demandado/indiciado/causante: juan Daniel López\r\n\t\t\t\t\tGarcía (Emplazado) | Defensor Privado: HEBER LEANDRO MANRIQUE\r\n\t\t\t\t\tAYALA ",
+      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: juan Daniel López\r\n\t\t\t\t\tGarcía (Emplazado) | Demandado/indiciado/causante: wilman  Hernán\r\n\t\t\t\t\tLópez | Defensor Privado: HEBER LEANDRO MANRIQUE\r\n\t\t\t\t\tAYALA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -3584,7 +3584,7 @@
       "fechaUltimaActuacion": "2025-08-08T00:00:00",
       "despacho": "DESPACHO 000 - CORTE SUPREMA DE JUSTICIA - LABORAL - BOGOTÁ *",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: SALA CIVIL DEL TRIBUNAL SUPERIOR DE DISTRITO JUDICIAL DE BOGOTA | Tercero Interviniente: SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO | Tercero Interviniente: RICARDO JAVIER GUTIERREZ CAMPOS | Tercero Interviniente: KAREN ANDREA HERRERA VEGA | Tercero Interviniente: MARIO ALEXANDER CORREA CORREA | Tercero Interviniente: JUAN DIEGO ALEJANDRO VALENCIA PEÑ PEÑA | Tercero Interviniente: DIEGO ROLANDO VIVAS PIZA | Tercero Interviniente: JUAN CARLOS CORTES AGUAS | Tercero Interviniente: LUZ ADRIANA ARIZA BUSTOS | Tercero Interviniente: PAULO ANDRES MORILLO MUÑOZ | Tercero Interviniente: JUAN DAVID AMAYA GAVIRIA | Tercero Interviniente: MARIA FERNANDA MENDEZ MONZON | Tercero Interviniente: MIGUEL ANGEL FAJARDO CARANTÓN | Tercero Interviniente: DIEGO ARMANDO LOPEZ QUEVEDO | Tercero Interviniente: SERGIO CAMILO ZAMUDIO GONZALEZ | Tercero Interviniente: NILDIERT JIMENEZ JARAMILLO | Tercero Interviniente: MARIA ALEJANDRA COY ULLOA | Tercero Interviniente: ALEJANDRO GONZALEZ SERNA | Tercero Interviniente: SANTIAGO TOQUICA YANGUAS ...",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: SALA CIVIL DEL TRIBUNAL SUPERIOR DE DISTRITO JUDICIAL DE BOGOTA | Tercero Interviniente: NILDIERT JIMENEZ JARAMILLO | Tercero Interviniente: SERGIO CAMILO ZAMUDIO GONZALEZ | Tercero Interviniente: DIEGO ARMANDO LOPEZ QUEVEDO | Tercero Interviniente: MIGUEL ANGEL FAJARDO CARANTÓN | Tercero Interviniente: MARIA FERNANDA MENDEZ MONZON | Tercero Interviniente: JUAN DAVID AMAYA GAVIRIA | Tercero Interviniente: PAULO ANDRES MORILLO MUÑOZ | Tercero Interviniente: LUZ ADRIANA ARIZA BUSTOS | Tercero Interviniente: JUAN CARLOS CORTES AGUAS | Tercero Interviniente: DIEGO ROLANDO VIVAS PIZA | Tercero Interviniente: JUAN DIEGO ALEJANDRO VALENCIA PEÑ PEÑA | Tercero Interviniente: DIEGO ANDRES RAMOS RUIZ | Tercero Interviniente: YESID ALBEIRO GUTIERREZ VILLALBA | Tercero Interviniente: FESUS DE DIOS ROCUTS PABON | Tercero Interviniente: JAVIER HERNANDO GUTIERREZ CRUZ | Tercero Interviniente: SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO | Tercero Interviniente: RICARDO JAVIER GUTIERREZ CAMPOS | Tercero Interviniente: KAREN ANDREA HERRERA VEGA ...",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -3776,7 +3776,7 @@
       "fechaUltimaActuacion": "2026-02-10T00:00:00",
       "despacho": "DESPACHO 000 - CORTE SUPREMA DE JUSTICIA - CIVIL - BOGOTÁ *",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO | Tercero Interviniente: ABDEL BARUC MEJIA CAMARGO | Tercero Interviniente: MARIO ALEXANDER CORREA CORREA | REPRESENTANTE LEGAL: ASTORGA MANAGEMENT SAS | APODERADO: DIEGO ANDRES DIAZ VEGA | DESPACHO ORIGEN: SALA CIVIL TRIBUNAL SUPERIOR DEL DISTRITO JUDICIAL DE BOGOTA ",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO | Tercero Interviniente: MARIO ALEXANDER CORREA CORREA | Tercero Interviniente: ABDEL BARUC MEJIA CAMARGO | REPRESENTANTE LEGAL: ASTORGA MANAGEMENT SAS | APODERADO: DIEGO ANDRES DIAZ VEGA | DESPACHO ORIGEN: SALA CIVIL TRIBUNAL SUPERIOR DEL DISTRITO JUDICIAL DE BOGOTA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4016,7 +4016,7 @@
       "fechaUltimaActuacion": "2025-07-23T00:00:00",
       "despacho": "JUZGADO 003 PROMISCUO MUNICIPAL DE SABANALARGA ",
       "departamento": "ATLÁNTICO",
-      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: ELIZABETH CRISTINA CUENTAS CANTILLO  \r\n\t\t\t\t\t | Demandado/indiciado/causante: ana idamis cantillo\r\n\t\t\t\t\tbrochero ",
+      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: ana idamis cantillo\r\n\t\t\t\t\tbrochero | Demandado/indiciado/causante: ELIZABETH CRISTINA CUENTAS CANTILLO  \r\n\t\t\t\t\t ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4052,7 +4052,7 @@
       "fechaUltimaActuacion": "2025-12-03T00:00:00",
       "despacho": "DESPACHO 000 - CORTE SUPREMA DE JUSTICIA - CIVIL - BOGOTÁ *",
       "departamento": "BOGOTÁ",
-      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: SALA CIVIL DEL TRIBUNAL SUPERIOR DE DISTRITO JUDICIAL DE BOGOTA | Tercero Interviniente: DIEGO ANDRES RAMOS RUIZ | Tercero Interviniente: RICARDO JAVIER GUTIERREZ CAMPOS | Tercero Interviniente: MARIA FERNANDA MENDEZ MONZON | Tercero Interviniente: NILDIERT JIMENEZ JARAMILLO | Tercero Interviniente: JUAN DIEGO ALEJANDRO VALENCIA PEÑ PEÑA | Tercero Interviniente: MIGUEL ANGEL FAJARDO CARANTÓN | Tercero Interviniente: YESID ALBEIRO GUTIERREZ VILLALBA | Tercero Interviniente: FESUS DE DIOS ROCUTS PABON | Tercero Interviniente: JUAN CARLOS CORTES AGUAS | Tercero Interviniente: JUAN DAVID AMAYA GAVIRIA | Tercero Interviniente: SERGIO CAMILO ZAMUDIO GONZALEZ | Tercero Interviniente: MARIANA PLAZAS ROMERO | Tercero Interviniente: JAVIER HERNANDO GUTIERREZ CRUZ | Tercero Interviniente: DIEGO ROLANDO VIVAS PIZA | Tercero Interviniente: LUZ ADRIANA ARIZA BUSTOS | Tercero Interviniente: PAULO ANDRES MORILLO MUÑOZ | Tercero Interviniente: DIEGO ARMANDO LOPEZ QUEVEDO | Tercero Interviniente: SANTIAGO TOQUICA YANGUAS ...",
+      "sujetosProcesales": "Demandante: FUNDACION CODERISE EN LIQUIDACION | Demandado: SALA CIVIL DEL TRIBUNAL SUPERIOR DE DISTRITO JUDICIAL DE BOGOTA | Tercero Interviniente: FESUS DE DIOS ROCUTS PABON | Tercero Interviniente: YESID ALBEIRO GUTIERREZ VILLALBA | Tercero Interviniente: MARÍA ALEJANDRA COY ULLOA | Tercero Interviniente: SANTIAGO TOQUICA YANGUAS | Tercero Interviniente: DIEGO ARMANDO LOPEZ QUEVEDO | Tercero Interviniente: PAULO ANDRES MORILLO MUÑOZ | Tercero Interviniente: LUZ ADRIANA ARIZA BUSTOS | Tercero Interviniente: DIEGO ROLANDO VIVAS PIZA | Tercero Interviniente: JAVIER HERNANDO GUTIERREZ CRUZ | Tercero Interviniente: ALEJANDRO GONZALEZ SERNA | Tercero Interviniente: MARIO ALEXANDER CORREA CORREA | Tercero Interviniente: KAREN ANDREA HERRERA VEGA | Tercero Interviniente: SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO | Tercero Interviniente: DIEGO ANDRES RAMOS RUIZ | Tercero Interviniente: RICARDO JAVIER GUTIERREZ CAMPOS | Tercero Interviniente: MARIA FERNANDA MENDEZ MONZON | Tercero Interviniente: NILDIERT JIMENEZ JARAMILLO | Tercero Interviniente: JUAN DIEGO ALEJANDRO VALENCIA PEÑ PEÑA ...",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4064,7 +4064,7 @@
       "fechaUltimaActuacion": "2025-06-12T00:00:00",
       "despacho": "JUZGADO 001 CIVIL DEL CIRCUITO DE GIRARDOTA ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: ricardo arquimedes castro\r\n\t\t\t\t\tquintero | Demandado/indiciado/causante: ana xiomara quintero\r\n\t\t\t\t\tcórdoba | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
+      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: ana xiomara quintero\r\n\t\t\t\t\tcórdoba | Demandado/indiciado/causante: ricardo arquimedes castro\r\n\t\t\t\t\tquintero | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4112,7 +4112,7 @@
       "fechaUltimaActuacion": "2026-12-14T00:00:00",
       "despacho": "DESPACHO 004 - JUZGADO MUNICIPAL - CIVIL - ITAGÜÍ *",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: HERNAN DARIO ECHEVERRY RAMIREZ | Demandado/indiciado/causante: DORA CONSUELO VELASQUEZ VELEZ ",
+      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: DORA CONSUELO VELASQUEZ VELEZ | Demandado/indiciado/causante: HERNAN DARIO ECHEVERRY RAMIREZ ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4448,7 +4448,7 @@
       "fechaUltimaActuacion": "2023-05-12T00:00:00",
       "despacho": "JUZGADO 001 CIVIL MUNICIPAL DE ENVIGADO ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: FIDEL FERNANDO CAICEDO CASTAÑO | Demandado/indiciado/causante: GLORIA BIVIANA CASTAÑO ARISTIZABAL ",
+      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: GLORIA BIVIANA CASTAÑO ARISTIZABAL | Demandado/indiciado/causante: FIDEL FERNANDO CAICEDO CASTAÑO ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4520,7 +4520,7 @@
       "fechaUltimaActuacion": "2025-12-04T00:00:00",
       "despacho": "JUZGADO 001 DE PEQUEÑAS CAUSAS  Y COMPETENCIA MÚLTIPLE DE ENVIGADO ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: OSCAR ANDRES CASTRO ZAPATA | Demandado/indiciado/causante: CLAUDIA YANNETT ZAPATA SANCHEZ ",
+      "sujetosProcesales": "Demandante/accionante: CODERISE INTERNATIONAL | Demandado/indiciado/causante: CLAUDIA YANNETT ZAPATA SANCHEZ | Demandado/indiciado/causante: OSCAR ANDRES CASTRO ZAPATA ",
       "esPrivado": false,
       "cantFilas": -1
     },
@@ -4532,7 +4532,7 @@
       "fechaUltimaActuacion": "2026-06-04T00:00:00",
       "despacho": "JUZGADO 001 CIVIL MUNICIPAL DE GIRARDOTA ",
       "departamento": "ANTIOQUIA",
-      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: ricardo arquimedes castro\r\n\t\t\t\t\tquintero | Demandado/indiciado/causante: ana xiomara quintero\r\n\t\t\t\t\tcórdoba | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
+      "sujetosProcesales": "Demandante/accionante: fundacion coderise en liquidacion | Demandado/indiciado/causante: ana xiomara quintero\r\n\t\t\t\t\tcórdoba | Demandado/indiciado/causante: ricardo arquimedes castro\r\n\t\t\t\t\tquintero | Defensor Privado: DIEGO ANDRES DIAZ\r\n\t\t\t\t\tVEGA ",
       "esPrivado": false,
       "cantFilas": -1
     },
